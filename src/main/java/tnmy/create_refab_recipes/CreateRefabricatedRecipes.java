@@ -110,6 +110,8 @@ public class CreateRefabricatedRecipes implements ModInitializer {
 					return CONFIG.enableGlowstoneRecipe;
 				case "enable_gunpowder":
 					return CONFIG.enableGunpowderRecipe;
+				case "enable_gunpowder_sulfur":
+					return CONFIG.enableGunpowderSulfurRecipe;
 				case "enable_lapis_lazuli":
 					return CONFIG.enableLapisLazuliRecipe;
 				case "enable_leather":
@@ -159,6 +161,7 @@ public class CreateRefabricatedRecipes implements ModInitializer {
 				CONFIG.enableCrimsiteRecipe = loaded.enableCrimsiteRecipe;
 				CONFIG.enableGlowstoneRecipe = loaded.enableGlowstoneRecipe;
 				CONFIG.enableGunpowderRecipe = loaded.enableGunpowderRecipe;
+				CONFIG.enableGunpowderSulfurRecipe = loaded.enableGunpowderSulfurRecipe;
 				CONFIG.enableLapisLazuliRecipe = loaded.enableLapisLazuliRecipe;
 				CONFIG.enableLeatherRecipe = loaded.enableLeatherRecipe;
 				CONFIG.enableOchrumRecipe = loaded.enableOchrumRecipe;

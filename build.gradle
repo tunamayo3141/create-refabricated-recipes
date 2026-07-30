@@ -45,11 +45,11 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	//Create Fly
-	implementation "maven.modrinth:create-fly:26.1.2-6.0.9-4"
+	// Create Fly
+	implementation "maven.modrinth:create-fly:${project.create_fly_version}"
 
 	// Just Enough Items for recipe testing (indev)
-	// implementation "maven.modrinth:jei:${project.jei_version}"
+	implementation "maven.modrinth:jei:${project.jei_version}"
 }
 
 processResources {

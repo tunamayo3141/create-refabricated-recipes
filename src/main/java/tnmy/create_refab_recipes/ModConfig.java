@@ -36,6 +36,7 @@ public class ModConfig {
     public boolean enableCrimsiteRecipe = true;
     public boolean enableGlowstoneRecipe = true;
     public boolean enableGunpowderRecipe = true;
+    public boolean enableGunpowderSulfurRecipe = true;
     public boolean enableLapisLazuliRecipe = true;
     public boolean enableLeatherRecipe = true;
     public boolean enableOchrumRecipe = true;
